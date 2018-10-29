@@ -1,5 +1,5 @@
 Welcome to the CompetitiveSites wiki!
 
-Hackerrank
+**Hackerrank**
 
 Dhayal - https://www.hackerrank.com/dhayalramk
